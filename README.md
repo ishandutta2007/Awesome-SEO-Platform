@@ -46,6 +46,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 |----------|-------------|---------|-----------------|--------------|
 | **[Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/)** | Industry-standard desktop website crawler for deep technical SEO audits. | £149/year | 500 URLs per crawl | $10M+ ARR |
 | **[Sitebulb](https://sitebulb.com/)** | Visual technical SEO crawler with prioritized hints, crawl maps, and stakeholder-friendly reports. | Starts at ~$13.50/mo | None (14-day trial) | $2M+ ARR |
+| **[Audra](https://audra.richexplorer.com/)** | Desktop (Mac/Windows) AI-search readiness auditor: checks GPTBot, ClaudeBot, PerplexityBot and Google-Extended crawl access, validates llms.txt and JSON-LD, and scores how quotable each page is. | $19 one-time (launch price) | 7-day free trial | Indie (founder-led) |
 
 ## 💻 Open-Source GitHub Projects
 
